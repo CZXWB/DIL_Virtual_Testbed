@@ -1,0 +1,28 @@
+# MATLAB 临时文件
+*.asv
+*.autosave
+*.m~ 
+*.mat
+
+# Simulink 临时文件
+*.slxc
+*.slx.r*
+*.mdl.r*
+*.autosave
+*.slprj/
+*.simstate
+
+# Mex 文件 (编译结果)
+*.mex*
+*.mexa64
+*.mexw64
+*.mexw32
+*.mexmaci64
+
+# 日志和临时
+*.log
+*.tmp
+
+# 系统文件
+.DS_Store
+Thumbs.db
